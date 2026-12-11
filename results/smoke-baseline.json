@@ -1,0 +1,120 @@
+{
+  "context": "kind-robofleet",
+  "namespace": "robofleet",
+  "seed": 42,
+  "requested_trials": 4,
+  "timeout_s": 90,
+  "requested_sizes": [
+    1,
+    5
+  ],
+  "started_utc": "2026-12-11T06:16:17Z",
+  "sizes": [
+    {
+      "replicas": 1,
+      "ready_pods": 1,
+      "scale_to_ready_s": 3.253,
+      "cpu_millicores": 12.631,
+      "memory_mib": 31.594,
+      "cpu_pods": 1,
+      "memory_pods": 1,
+      "metrics_errors": [],
+      "sample_seconds": 15,
+      "telemetry_pods": 1,
+      "telemetry_pods_with_delivery": 1,
+      "observed_telemetry_messages_s": 5.048,
+      "telemetry_errors": [],
+      "ready_pods_after_sampling": 1
+    },
+    {
+      "replicas": 5,
+      "ready_pods": 5,
+      "scale_to_ready_s": 2.929,
+      "cpu_millicores": 108.655,
+      "memory_mib": 157.93,
+      "cpu_pods": 5,
+      "memory_pods": 5,
+      "metrics_errors": [],
+      "sample_seconds": 15,
+      "telemetry_pods": 5,
+      "telemetry_pods_with_delivery": 5,
+      "observed_telemetry_messages_s": 24.826,
+      "telemetry_errors": [],
+      "ready_pods_after_sampling": 5
+    }
+  ],
+  "trials": [
+    {
+      "type": "container_restart",
+      "recovered": true,
+      "injected": true,
+      "target": "robofleet-5956557fc-d248g",
+      "target_uid": "a9bb1378-1d90-446b-8fec-96d6e19f0ce7",
+      "before_restarts": 0,
+      "latency_s": 3.682,
+      "recovered_pod": "robofleet-5956557fc-d248g",
+      "recovered_uid": "a9bb1378-1d90-446b-8fec-96d6e19f0ce7",
+      "after_restarts": 1
+    },
+    {
+      "type": "pod_replacement",
+      "recovered": true,
+      "injected": true,
+      "target": "robofleet-5956557fc-d248g",
+      "target_uid": "a9bb1378-1d90-446b-8fec-96d6e19f0ce7",
+      "before_restarts": 1,
+      "latency_s": 3.317,
+      "recovered_pod": "robofleet-5956557fc-qh22r",
+      "recovered_uid": "f01752f1-0588-4d50-be7d-8d1dae8a63e8",
+      "after_restarts": 0
+    },
+    {
+      "type": "pod_replacement",
+      "recovered": true,
+      "injected": true,
+      "target": "robofleet-5956557fc-dh8j4",
+      "target_uid": "92e0e145-5477-47b6-90ea-d3abe4976f37",
+      "before_restarts": 0,
+      "latency_s": 2.697,
+      "recovered_pod": "robofleet-5956557fc-9pkps",
+      "recovered_uid": "ef34aa73-20a1-4126-b5c7-e8c00aab15aa",
+      "after_restarts": 0
+    },
+    {
+      "type": "container_restart",
+      "recovered": true,
+      "injected": true,
+      "target": "robofleet-5956557fc-9pkps",
+      "target_uid": "ef34aa73-20a1-4126-b5c7-e8c00aab15aa",
+      "before_restarts": 0,
+      "latency_s": 3.949,
+      "recovered_pod": "robofleet-5956557fc-9pkps",
+      "recovered_uid": "ef34aa73-20a1-4126-b5c7-e8c00aab15aa",
+      "after_restarts": 1
+    }
+  ],
+  "recovery": {
+    "container_restart": {
+      "trials": 2,
+      "injected": 2,
+      "successful": 2,
+      "success_pct": 100.0,
+      "median_s": 3.816,
+      "p95_s": 3.949,
+      "max_s": 3.949
+    },
+    "pod_replacement": {
+      "trials": 2,
+      "injected": 2,
+      "successful": 2,
+      "success_pct": 100.0,
+      "median_s": 3.007,
+      "p95_s": 3.317,
+      "max_s": 3.317
+    }
+  },
+  "status": "complete",
+  "image": "robofleet:local-6447f33472b31fe4f212c83b09398633fbcef2db1a81b5bf6ef5fd355cc04d11",
+  "kubernetes": "v1.32.2",
+  "failure_fleet_size": 5
+}
